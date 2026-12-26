@@ -39,8 +39,8 @@
 window.NARROWS_RATES = Object.freeze({
 
   version:      '1.1',
-  last_updated: '2026-12-25',
-  source:       'Yahoo Finance auto-update 2026-12-25 (Brent 90.8 USD/bbl, BDI n/a) [DEGRADED]',
+  last_updated: '2026-12-26',
+  source:       'Yahoo Finance auto-update 2026-12-26 (Brent 90.8 USD/bbl, BDI n/a) [DEGRADED]',
 
   // ---------------------------------------------------------------------------
   // Vessel day rates
